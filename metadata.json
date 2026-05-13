@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Mobile Chat",
+  "description": "A responsive, mobile-friendly chat application powered by Gemini 3 Flash.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
